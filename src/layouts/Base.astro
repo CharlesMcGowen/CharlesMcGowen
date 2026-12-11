@@ -1,0 +1,58 @@
+---
+import '../styles/global.css';
+import { withBase } from '../data/site';
+
+interface Props {
+  title: string;
+  description?: string;
+}
+
+const { title, description = 'Charles McGowen: senior web/API penetration tester, Python tooling, and AI-assisted builds.' } = Astro.props;
+const path = Astro.url.pathname;
+const nav = [
+  { href: withBase('/'), label: 'Home' },
+  { href: withBase('/projects/'), label: 'Projects' },
+  { href: withBase('/blog/'), label: 'Blog' },
+  { href: withBase('/about/'), label: 'About' },
+];
+const homeHref = withBase('/');
+const isActive = (href: string) => (href === homeHref ? path === homeHref : path.startsWith(href));
+const fullTitle = title === 'Home' ? 'Charles McGowen' : `${title} | Charles McGowen`;
+const canonicalUrl = new URL(path, Astro.site);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{fullTitle}</title>
+    <meta name="description" content={description} />
+    <meta property="og:title" content={fullTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href={withBase('/favicon.svg')} />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="sitemap" href={withBase('/sitemap-index.xml')} />
+  </head>
+  <body>
+    <header class="site">
+      <div class="wrap">
+        <a class="brand" href={homeHref}>Charles McGowen</a>
+        <nav class="main" aria-label="Main">
+          {nav.map((n) => <a href={n.href} aria-current={isActive(n.href) ? 'page' : undefined}>{n.label}</a>)}
+        </nav>
+      </div>
+    </header>
+    <main>
+      <div class="wrap"><slot /></div>
+    </main>
+    <footer class="site">
+      <div class="wrap">
+        Static site built with Astro &middot; <a href="https://github.com/CharlesMcGowen">GitHub</a> &middot; Client and employer details are sanitized.
+      </div>
+    </footer>
+  </body>
+</html>
