@@ -2,7 +2,7 @@
 
 Web and API penetration tester. I build Python security tools and run local AI and formal-verification experiments.
 
-**[Blog & projects →](https://charlesmcgowen.github.io/CharlesMcGowenBlog/)**
+**[Blog & projects →](https://charlesmcgowen.github.io/)**
 
 ## Selected Repos
 
@@ -15,14 +15,14 @@ Web and API penetration tester. I build Python security tools and run local AI a
 
 ## Writing
 
-- [Testing 'Neuralese' for Multi-Agent Token Costs: What I Measured](https://charlesmcgowen.github.io/CharlesMcGowenBlog/blog/kv-cache-relay-vs-neuralese/) — Measuring KV-cache handoffs vs. text relays (-38.2% tokens, -23.9% cost), prefix caching, and scaling limits.
-- [Why Low-Level Python Still Matters When Reviewing AI Code](https://charlesmcgowen.github.io/CharlesMcGowenBlog/blog/python-before-ai/) — How raw-socket experience helps catch subtle bugs in LLM-generated code.
-- [Tools Born Out of Annoyance](https://charlesmcgowen.github.io/CharlesMcGowenBlog/blog/tools-born-out-of-annoyance/) — Raw-socket `socket`/`ssl` HTTP smugglers, Erika, and the Nmap Timing Visualizer.
-- [From HTB and Bug Bounties to Senior Pentester](https://charlesmcgowen.github.io/CharlesMcGowenBlog/blog/self-taught-to-senior-pentester/) — Notes from bug bounties, Hack The Box, BrakeSec CTF, and enterprise assessments.
+- [Testing 'Neuralese' for Multi-Agent Token Costs: What I Measured](https://charlesmcgowen.github.io/blog/kv-cache-relay-vs-neuralese/) — Measuring KV-cache handoffs vs. text relays (-38.2% tokens, -23.9% cost), prefix caching, and scaling limits.
+- [Why Low-Level Python Still Matters When Reviewing AI Code](https://charlesmcgowen.github.io/blog/python-before-ai/) — How raw-socket experience helps catch subtle bugs in LLM-generated code.
+- [Tools Born Out of Annoyance](https://charlesmcgowen.github.io/blog/tools-born-out-of-annoyance/) — Raw-socket `socket`/`ssl` HTTP smugglers, Erika, and the Nmap Timing Visualizer.
+- [From HTB and Bug Bounties to Senior Pentester](https://charlesmcgowen.github.io/blog/self-taught-to-senior-pentester/) — Notes from bug bounties, Hack The Box, BrakeSec CTF, and enterprise assessments.
 
 ## Links
 
-- [Blog](https://charlesmcgowen.github.io/CharlesMcGowenBlog/) ([source](https://github.com/CharlesMcGowen/CharlesMcGowenBlog))
+- [Blog](https://charlesmcgowen.github.io/) ([source](https://github.com/CharlesMcGowen/CharlesMcGowen.github.io))
 - [LinkedIn](https://www.linkedin.com/in/charlie-mcgowen/)
 - [Mastodon (@ChickenPwny)](https://infosec.exchange/@ChickenPwny)
 - [Bluesky (@chickenpwny.bsky.social)](https://bsky.app/profile/chickenpwny.bsky.social)
