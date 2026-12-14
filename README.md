@@ -18,7 +18,7 @@ Web and API penetration tester. I build Python security tools and run local AI a
 - [Testing 'Neuralese' for Multi-Agent Token Costs: What I Measured](https://charlesmcgowen.github.io/CharlesMcGowenBlog/blog/kv-cache-relay-vs-neuralese/) — Measuring KV-cache handoffs vs. text relays (-38.2% tokens, -23.9% cost), prefix caching, and scaling limits.
 - [Why Low-Level Python Still Matters When Reviewing AI Code](https://charlesmcgowen.github.io/CharlesMcGowenBlog/blog/python-before-ai/) — How raw-socket experience helps catch subtle bugs in LLM-generated code.
 - [Tools Born Out of Annoyance](https://charlesmcgowen.github.io/CharlesMcGowenBlog/blog/tools-born-out-of-annoyance/) — Raw-socket `socket`/`ssl` HTTP smugglers, Erika, and the Nmap Timing Visualizer.
-- [From HTB and Bug Bounties to Senior Pentester](https://charlesmcgowen.github.io/CharlesMcGowenBlog/blog/self-taught-to-senior-pentester/) — Notes from bug bounties, Hack The Box, Brakesec CTF, and enterprise assessments.
+- [From HTB and Bug Bounties to Senior Pentester](https://charlesmcgowen.github.io/CharlesMcGowenBlog/blog/self-taught-to-senior-pentester/) — Notes from bug bounties, Hack The Box, BrakeSec CTF, and enterprise assessments.
 
 ## Links
 
