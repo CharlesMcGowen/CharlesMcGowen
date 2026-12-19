@@ -1,28 +1,29 @@
 # Charles McGowen
 
-Web and API penetration tester. I build Python security tools and run local AI and formal-verification experiments.
+AI systems and Python security engineer. I build lightweight verification, admission-control, and inspection tools for machine-learning and application workflows.
 
-**[Blog & projects →](https://charlesmcgowen.github.io/)**
+**[Blog & full project index →](https://charlesmcgowen.github.io/)**
 
-## Selected Repos
+## Open-Source Tools
 
-- [Erika](https://github.com/CharlesMcGowen/Erika) — CLI email monitor for spotting fake-recruiter phishing and fraud, with Gmail OAuth2 support and threat scoring.
-- [NmapTimingTemplateVisualizer](https://github.com/CharlesMcGowen/NmapTimingTemplateVisualizer) — Interactive browser visualizer for Nmap `T0`–`T5` timing templates.
-- [AzureOrder365](https://github.com/CharlesMcGowen/AzureOrder365) — Web app for visualizing Azure security logs with threat-intel analysis and interactive mapping.
-- [Sabrina-Console](https://github.com/CharlesMcGowen/Sabrina-Console) — Multi-agent orchestration framework for local GPU fleets, Lean 4 proof verification, and tool-use experiments.
-- [Cryptographically-Gated-Task-Arithmetic-for-Mathematical-LoRA-Swarms](https://github.com/CharlesMcGowen/Cryptographically-Gated-Task-Arithmetic-for-Mathematical-LoRA-Swarms) — Lean 4 header-guard verification and norm-calibrated DARE-TIES LoRA task-arithmetic experiments.
-- [Safe-Agentic-Security-Assessment-and-Non-Linear-Skill-Benchmarking](https://github.com/CharlesMcGowen/Safe-Agentic-Security-Assessment-and-Non-Linear-Skill-Benchmarking) — Static regex/AST validation, safety-guard checks, and paired A/B skill evaluations on local models.
+- **[safetensors-audit](https://github.com/CharlesMcGowen/safetensors-audit)** — Zero-PyTorch `.safetensors` checkpoint inspector, `NaN`/`Inf` and sparsity profiler, layer diff, and RFC 6962 Merkle + Ed25519 bit-level verifier.
+- **[agent-budget-gate](https://github.com/CharlesMcGowen/agent-budget-gate)** — Zero-dependency Python `sqlite3` WAL admission gate for multi-agent LLM loops: atomic token-budget reservations, handoff size limits, read-only fanout caps, and SHA-256 task deduplication.
+- **[Erika](https://github.com/CharlesMcGowen/Erika)** — Self-hosted CLI email monitor for spotting recruiter phishing and fraud, with Gmail OAuth2 support and threat scoring.
+- **[NmapTimingTemplateVisualizer](https://github.com/CharlesMcGowen/NmapTimingTemplateVisualizer)** — Interactive browser visualizer for Nmap `T0`–`T5` timing templates, scan speed, and probe parallelism.
+- **[AzureOrder365](https://github.com/CharlesMcGowen/AzureOrder365)** — Web app for visualizing Azure security logs with threat-intel analysis and interactive mapping.
+- **[Privacy-First-Resume-Review](https://github.com/CharlesMcGowen/Privacy-First-Resume-Review)** — Client-side resume review tool that runs locally in the browser without sending user files to a backend.
 
-## Writing
+## Recent Technical Writing
 
-- [Testing 'Neuralese' for Multi-Agent Token Costs: What I Measured](https://charlesmcgowen.github.io/blog/kv-cache-relay-vs-neuralese/) — Measuring KV-cache handoffs vs. text relays (-38.2% tokens, -23.9% cost), prefix caching, and scaling limits.
-- [Why Low-Level Python Still Matters When Reviewing AI Code](https://charlesmcgowen.github.io/blog/python-before-ai/) — How raw-socket experience helps catch subtle bugs in LLM-generated code.
-- [Tools Born Out of Annoyance](https://charlesmcgowen.github.io/blog/tools-born-out-of-annoyance/) — Raw-socket `socket`/`ssl` HTTP smugglers, Erika, and the Nmap Timing Visualizer.
-- [From HTB and Bug Bounties to Senior Pentester](https://charlesmcgowen.github.io/blog/self-taught-to-senior-pentester/) — Notes from bug bounties, Hack The Box, BrakeSec CTF, and enterprise assessments.
+- [Programming Neural Weights: Zero-Gradient Policies, Raw `.safetensors` Auditing, and Single-Bit Merkle Verification](https://charlesmcgowen.github.io/blog/reading-a-printed-neural-network/)
+- [Stopping a 53M-Token Agent Runaway: Context Firewalls and Pre-Spawn Admission Control](https://charlesmcgowen.github.io/blog/context-firewalls-and-pre-spawn-admission-control/)
+- [Agent-to-Agent Languages: Why Production Systems Still Speak Structured English](https://charlesmcgowen.github.io/blog/why-a2a-protocols-keep-converging-on-english/)
+- [Testing 'Neuralese' for Multi-Agent Token Costs: What I Measured](https://charlesmcgowen.github.io/blog/kv-cache-relay-vs-neuralese/)
+- [Why Low-Level Python Still Matters When Reviewing AI Code](https://charlesmcgowen.github.io/blog/python-before-ai/)
 
 ## Links
 
-- [Blog](https://charlesmcgowen.github.io/) ([source](https://github.com/CharlesMcGowen/CharlesMcGowen.github.io))
+- [Website & Blog](https://charlesmcgowen.github.io/)
 - [LinkedIn](https://www.linkedin.com/in/charlie-mcgowen/)
 - [Mastodon (@ChickenPwny)](https://infosec.exchange/@ChickenPwny)
 - [Bluesky (@chickenpwny.bsky.social)](https://bsky.app/profile/chickenpwny.bsky.social)
